@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tauheed Ahmad — Full Stack &amp; Mobile App Developer</title>
+  <meta name="description" content="Tauheed Ahmad — React Native Mobile App Developer & Full Stack Engineer with 3+ years of professional experience building cross-platform iOS & Android apps. Specializing in React Native (Expo), Next.js, Node.js, and real-time features. Serving clients in UK, France & worldwide." />
+  <meta name="keywords" content="React Native Developer, Full Stack Developer, Mobile App Developer, React Native Expo, Next.js, Node.js, Freelance Developer, Cross-Platform Apps, iOS Android Developer, Socket.io, Firebase, MongoDB, Stripe Integration, UK France Remote Developer" />
+  <meta name="author" content="Tauheed Ahmad" />
+  <meta property="og:title" content="Tauheed Ahmad — Full Stack & Mobile App Developer" />
+  <meta property="og:description" content="I build high-performance websites & mobile apps that grow businesses." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ══════════════════════════════════════════════════ NAV ══════════════════════════════════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Tauheed <span class="accent">Ahmad</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="nav-cta">Let's Talk</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════ HERO ══════════════════════════════════════════════════ -->
+  <header id="hero" class="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge reveal"><span class="badge-dot"></span> Available for Freelance — Worldwide</div>
+      <h1 class="hero-headline reveal">I Build High-Performance<br/>Websites &amp; Mobile Apps<br/>That <span class="gradient-text">Grow Businesses</span></h1>
+      <p class="hero-sub reveal">I build premium iOS, Android, and Web applications that turn visitors into customers. Fast, reliable, and optimized for business growth.</p>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn btn-primary">Start a Project</a>
+        <a href="#projects" class="btn btn-outline">View Work</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Projects Delivered</div></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><div class="stat-num">3+</div><div class="stat-label">Years Experience</div></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">On-Time Delivery</div></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator"></div>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════ ABOUT ══════════════════════════════════════════════════ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <p class="section-tag reveal">— Introduction</p>
+      <h2 class="section-title reveal">Crafting Digital<br/>Experiences That <span class="gradient-text">Matter</span></h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I help businesses build, launch, and scale high-performance mobile and web apps. With 3+ years of professional experience, I specialize in building iOS & Android applications using <strong>React Native (Expo)</strong>, fast web platforms using <strong>Next.js / React</strong>, and robust backends with <strong>Node.js</strong>.</p>
+          <p>I have shipped production-grade apps with real-time features (live video streaming, chat), secure Stripe payments, mapping systems, and AI models for international clients in the <strong>UK and France</strong>. My goal is to build secure, pixel-perfect software that solves business challenges and maintains a <strong>100% on-time delivery record</strong>.</p>
+          <div class="about-chips">
+            <span class="chip">React Native (Expo)</span>
+            <span class="chip">React.js / Next.js</span>
+            <span class="chip">Node.js / Express</span>
+            <span class="chip">MongoDB / Firebase</span>
+            <span class="chip">Socket.io / Real-Time</span>
+            <span class="chip">Stripe / Google Maps</span>
+            <span class="chip">Docker / CI/CD</span>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="code-window">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <pre><code><span class="code-kw">const</span> <span class="code-fn">developer</span> = {
+  <span class="code-key">name</span>: <span class="code-str">"Tauheed Ahmad"</span>,
+  <span class="code-key">role</span>: <span class="code-str">"RN & Full Stack Dev"</span>,
+  <span class="code-key">stack</span>: [
+    <span class="code-str">"React Native (Expo)"</span>,
+    <span class="code-str">"Next.js / React"</span>,
+    <span class="code-str">"Node.js / Express"</span>,
+    <span class="code-str">"MongoDB / Firebase"</span>
+  ],
+  <span class="code-key">clients</span>: <span class="code-str">"UK, France, Global"</span>,
+  <span class="code-fn">deliver</span>: () =&gt;
+    <span class="code-str">"100% on-time, every time."</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ SERVICES ══════════════════════════════════════════════════ -->
+  <section id="services" class="section services">
+    <div class="container">
+      <p class="section-tag reveal">— Services</p>
+      <h2 class="section-title reveal">Solutions I <span class="gradient-text">Deliver</span></h2>
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card reveal" id="service-web">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Website Development</h3>
+          <p>Blazing-fast, responsive web apps built with React.js and Next.js 15. From marketplaces to SaaS dashboards with Tailwind, Redux, and Framer Motion.</p>
+          <div class="service-tags">
+            <span>React.js</span><span>Next.js 15</span><span>Tailwind</span>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="service-card reveal" id="service-mobile">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p>Cross-platform iOS & Android apps using React Native (Expo) with push notifications, GPS, camera, live streaming, and app store deployment.</p>
+          <div class="service-tags">
+            <span>React Native</span><span>Expo</span><span>Capacitor</span>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="service-card reveal" id="service-backend">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Backend & Real-Time</h3>
+          <p>Scalable Node.js/Express backends with MongoDB & Firebase Firestore. Real-time features with Socket.io, push notifications, and live streaming.</p>
+          <div class="service-tags">
+            <span>Node.js</span><span>MongoDB</span><span>Socket.io</span>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="service-card reveal" id="service-api">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>API & Cloud Integration</h3>
+          <p>Seamless third-party integrations — Stripe payments, Google Maps, Hugging Face AI, Cloudinary media, and CI/CD pipeline setup with Docker.</p>
+          <div class="service-tags">
+            <span>Stripe</span><span>Google Maps</span><span>Cloudinary</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ PROCESS ══════════════════════════════════════════════════ -->
+  <section id="process" class="section process">
+    <div class="container">
+      <p class="section-tag reveal">— Working Process</p>
+      <h2 class="section-title reveal">How I Bring Your <span class="gradient-text">Ideas to Life</span></h2>
+      <div class="process-grid">
+        <!-- Step 1 -->
+        <div class="process-card reveal">
+          <div class="process-num">01</div>
+          <h3>Discovery &amp; Strategy</h3>
+          <p>We clarify your goals, specify features, and select the optimal tech stack (React Native / Next.js) for speed and scale.</p>
+          <ul class="process-list">
+            <li>Scope Definition</li>
+            <li>Stack Selection</li>
+            <li>Project Roadmap</li>
+          </ul>
+        </div>
+        <!-- Step 2 -->
+        <div class="process-card reveal">
+          <div class="process-num">02</div>
+          <h3>Architecture &amp; UX</h3>
+          <p>I map the user flow, define database schemas (Firebase/MongoDB), and outline clean, responsive layouts.</p>
+          <ul class="process-list">
+            <li>User Flow Mapping</li>
+            <li>Schema Design</li>
+            <li>UI/UX Blueprint</li>
+          </ul>
+        </div>
+        <!-- Step 3 -->
+        <div class="process-card reveal">
+          <div class="process-num">03</div>
+          <h3>Development &amp; APIs</h3>
+          <p>Writing clean code, setting up real-time sync with Socket.io, and integrating payments (Stripe) and features.</p>
+          <ul class="process-list">
+            <li>Clean Coding</li>
+            <li>API Integrations</li>
+            <li>Real-Time Sync</li>
+          </ul>
+        </div>
+        <!-- Step 4 -->
+        <div class="process-card reveal">
+          <div class="process-num">04</div>
+          <h3>QA &amp; Store Launch</h3>
+          <p>Rigorous multi-device testing followed by managed deployments to App Store, Google Play, and Vercel.</p>
+          <ul class="process-list">
+            <li>Device Testing</li>
+            <li>Store Publishing</li>
+            <li>CI/CD Deployment</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ PROJECTS ══════════════════════════════════════════════════ -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <p class="section-tag reveal">— Portfolio</p>
+      <h2 class="section-title reveal">Selected <span class="gradient-text">Work</span></h2>
+      <div class="projects-grid">
+        <!-- Project 1: Trips -->
+        <article class="project-card reveal" id="project-trips">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:200">
+              <div class="phone-mockup">
+                <div class="phone-notch"></div>
+                <div class="phone-screen bg-trips">
+                  <div class="mock-header">
+                    <span class="mock-logo">Trips</span>
+                    <div class="mock-avatar">DL</div>
+                  </div>
+                  <div class="mock-card">
+                    <div class="mock-card-img" style="background: linear-gradient(135deg, #00d4ff, #7c6aff);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"/></svg>
+                    </div>
+                    <div class="mock-card-title">France Travel Guide</div>
+                    <div class="mock-card-badge">Live Map</div>
+                  </div>
+                  <div class="mock-nav">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Trips — Travel Social Network</h3>
+            <p>Successfully launched on the iOS App Store. Integrates a geolocation passport stamp system and high-fidelity real-time streaming, delivering a seamless social network for global travelers.</p>
+            <div class="project-stack">
+              <span>React Native</span><span>Node.js</span><span>MongoDB</span><span>Firebase</span><span>Socket.io</span>
+            </div>
+            <a href="https://apps.apple.com/pk/app/trips-discover-the-planet/id6760894554" target="_blank" rel="noopener" class="btn btn-sm">App Store →</a>
+          </div>
+        </article>
+
+        <!-- Project 2: Zenitalia -->
+        <article class="project-card reveal" id="project-zenitalia">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:35">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <div class="browser-address">zenitalia.com</div>
+                </div>
+                <div class="browser-screen bg-zenitalia">
+                  <div class="mock-nav-web" style="background: #fff; border-bottom: 1px solid #e5e5e7;">
+                    <div class="mock-logo-web" style="color: #06060a; font-family: 'Inter', sans-serif;">Zen Italia</div>
+                    <div class="mock-nav-links"><span style="background: #86868b;"></span><span style="background: #86868b;"></span></div>
+                  </div>
+                  <div class="mock-grid-web" style="padding: 10px 12px; gap: 8px;">
+                    <div class="mock-item-web" style="background: #fff; border: 1px solid #e5e5e7; padding: 6px; border-radius: 8px;">
+                      <div class="mock-item-header" style="background: linear-gradient(135deg, #f8ce3d, #ffb800); height: 44px; border-radius: 4px;"></div>
+                      <div class="mock-item-text" style="color: #1d1d1f; font-size: 0.42rem;">Villa San Remo</div>
+                      <div class="mock-item-price" style="color: #5cb54a; font-size: 0.38rem;">€280,000</div>
+                    </div>
+                    <div class="mock-item-web" style="background: #fff; border: 1px solid #e5e5e7; padding: 6px; border-radius: 8px;">
+                      <div class="mock-item-header" style="background: linear-gradient(135deg, #5cb54a, #3b82f6); height: 44px; border-radius: 4px;"></div>
+                      <div class="mock-item-text" style="color: #1d1d1f; font-size: 0.42rem;">Sea View Apt</div>
+                      <div class="mock-item-price" style="color: #5cb54a; font-size: 0.38rem;">€190,000</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Zenitalia — Property Search &amp; Booking</h3>
+            <p>Premium real estate booking and discovery platform built for French buyers purchasing properties in Italy. Integrates localized mapping, secure client consultations, and multi-step booking workflows.</p>
+            <div class="project-stack">
+              <span>Next.js</span><span>Tailwind CSS</span><span>Cloudinary</span><span>Booking Engine</span><span>Responsive</span>
+            </div>
+            <a href="https://zenitalia.com/home" target="_blank" rel="noopener" class="btn btn-sm">Live Site →</a>
+          </div>
+        </article>
+
+        <!-- Project 3: Circle Proof -->
+        <article class="project-card reveal" id="project-circleproof">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:40">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <div class="browser-address">circleproof.com</div>
+                </div>
+                <div class="browser-screen bg-circleproof">
+                  <div class="mock-dash">
+                    <div class="mock-sidebar">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="mock-main">
+                      <div class="mock-chart-header">
+                        <div class="mock-title-web">Analytics</div>
+                        <div class="mock-badge-web">Verified</div>
+                      </div>
+                      <div class="mock-chart">
+                        <div class="mock-chart-bar" style="--h:40%;"></div>
+                        <div class="mock-chart-bar" style="--h:75%;"></div>
+                        <div class="mock-chart-bar" style="--h:50%;"></div>
+                        <div class="mock-chart-bar" style="--h:90%;"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Circle Proof — Verification Platform</h3>
+            <p>Built a custom universal form architecture that reduced development overhead by 60%. Deployed responsive analytics dashboards and real-time Socket.io status updates.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Socket.io</span>
+            </div>
+            <a href="https://dev.circleproof.com/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo →</a>
+          </div>
+        </article>
+
+        <!-- Project 4: Gericht Restaurant -->
+        <article class="project-card reveal" id="project-gericht">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:45">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <div class="browser-address">gericht-restaurant.net</div>
+                </div>
+                <div class="browser-screen bg-gericht">
+                  <div class="mock-nav-web">
+                    <div class="mock-logo-web">Gericht</div>
+                    <div class="mock-nav-links"><span></span><span></span></div>
+                  </div>
+                  <div class="mock-grid-web" style="padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; justify-content: center; align-items: center; text-align: center; height: 100%;">
+                    <div style="font-size: 0.75rem; font-weight: 900; color: #d4af37; font-family: Playfair Display, serif; letter-spacing: 0.05em; line-height: 1;">The Key To Fine Dining</div>
+                    <div style="font-size: 0.38rem; color: var(--text-secondary); max-width: 80%;">Savor exquisite flavors and discover gourmet recipes crafted by world-class culinary master chefs.</div>
+                    <div style="width: 32px; height: 2px; background: #d4af37; border-radius: 2px;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Gericht — Fine Dining Platform</h3>
+            <p>Premium fine dining web experience. Developed with pixel-perfect responsive layouts, luxury culinary branding, and elegant CSS transitions to attract high-end clientele.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>CSS Grid</span><span>Framer Motion</span><span>Responsive</span>
+            </div>
+            <a href="https://gericht-restro-app.netlify.app/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo →</a>
+          </div>
+        </article>
+
+        <!-- Project 5: Tomato Restaurant -->
+        <article class="project-card reveal" id="project-tomato">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:15">
+              <div class="phone-mockup">
+                <div class="phone-notch"></div>
+                <div class="phone-screen bg-tomato">
+                  <div class="mock-header">
+                    <span class="mock-logo" style="color:#ff4343;">Tomato.</span>
+                    <div class="mock-avatar">TM</div>
+                  </div>
+                  <div class="mock-card" style="border-color: rgba(255, 67, 67, 0.15);">
+                    <div class="mock-card-img" style="background: linear-gradient(135deg, #ff4d4d, #ff9f43);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div class="mock-card-title">Order #8423 Placed</div>
+                    <div class="mock-card-badge" style="background: rgba(255, 67, 67, 0.15); color: #ff4d4d;">Pasta &amp; Pizza</div>
+                  </div>
+                  <div class="mock-nav">
+                    <span style="background:#ff4d4d;"></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Tomato — Food Delivery &amp; Booking</h3>
+            <p>Custom food delivery and table reservation platform. Features dynamic online menus, interactive cart item state management, and streamlined customer checkout forms.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>CSS Modules</span><span>State Management</span><span>Web App</span>
+            </div>
+            <a href="https://tomato-resturant.vercel.app/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo →</a>
+          </div>
+        </article>
+
+        <!-- Project 6: Wanderlust Hair Salon -->
+        <article class="project-card reveal" id="project-wanderlust">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:180">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <div class="browser-address">wanderlustsalon.com</div>
+                </div>
+                <div class="browser-screen bg-wanderlust">
+                  <div class="mock-nav-web">
+                    <div class="mock-logo-web" style="font-family: serif;">Wanderlust</div>
+                    <div class="mock-nav-links"><span></span><span></span></div>
+                  </div>
+                  <div class="mock-grid-web" style="grid-template-columns: 1.2fr 0.8fr; gap: 6px; padding: 10px;">
+                    <div class="mock-item-web" style="justify-content: center; padding: 4px;">
+                      <div class="mock-item-text" style="font-size: 0.5rem; font-weight: 800;">Styling Services</div>
+                      <div style="font-size: 0.32rem; color: var(--text-secondary);">Balayage, Cuts &amp; Blowouts</div>
+                    </div>
+                    <div class="mock-item-web" style="background: var(--accent); color: #fff; align-items: center; justify-content: center; text-align: center; border: none; padding: 4px;">
+                      <div style="font-size: 0.45rem; font-weight: 700;">Book Now</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Wanderlust — Premium Hair Salon</h3>
+            <p>Modern web booking portal for a premium hair salon. Offers clients styling service selections, live availability scheduling boards, and stylist portfolio galleries.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>Tailwind CSS</span><span>Scheduling UI</span><span>Static Site</span>
+            </div>
+            <a href="https://wanderlustsalon.netlify.app/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo →</a>
+          </div>
+        </article>
+
+        <!-- Project 7: GG Hair Salon -->
+        <article class="project-card reveal" id="project-gghair">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:260">
+              <div class="phone-mockup">
+                <div class="phone-notch"></div>
+                <div class="phone-screen bg-gghair">
+                  <div class="mock-header">
+                    <span class="mock-logo">GG Hair</span>
+                    <div class="mock-avatar">GG</div>
+                  </div>
+                  <div class="mock-card" style="border-color: rgba(124, 106, 255, 0.15);">
+                    <div class="mock-card-img" style="background: linear-gradient(135deg, #7c6aff, #00d4ff);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div class="mock-card-title">Stylist: Nick Hairworks</div>
+                    <div class="mock-card-badge">Appointment Set</div>
+                  </div>
+                  <div class="mock-nav">
+                    <span></span><span style="background: var(--accent);"></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>GG Hair Salon — Stylist Scheduling</h3>
+            <p>Interactive mobile booking interface for GG Hair Salon. Features seamless stylist selection, appointment calendar scheduling, and automated client feedback flows.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>CSS Modules</span><span>Appointment UI</span><span>Single Page App</span>
+            </div>
+            <a href="https://n8nnkhairworks.vercel.app/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo →</a>
+          </div>
+        </article>
+
+        <!-- Project 8: Aura Beauty Lounge -->
+        <article class="project-card reveal" id="project-aura">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:340">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <div class="browser-address">aurabeautylounge.com</div>
+                </div>
+                <div class="browser-screen bg-aura">
+                  <div class="mock-nav-web">
+                    <div class="mock-logo-web" style="font-family: serif; letter-spacing: 0.1em; color: #ff85a2;">Aura</div>
+                    <div class="mock-nav-links"><span></span><span></span></div>
+                  </div>
+                  <div class="mock-grid-web" style="padding: 12px; gap: 8px; text-align: center; justify-content: center; display: flex; flex-direction: column; align-items: center; height: 100%;">
+                    <div style="font-size: 0.65rem; font-weight: 800; color: #ff85a2;">Nurture Your Natural Beauty</div>
+                    <div style="font-size: 0.35rem; color: var(--text-secondary); max-width: 85%;">Indulge in our luxurious skincare, cosmetic treatments, and premium spa therapies.</div>
+                    <div style="padding: 2px 8px; border-radius: 20px; border: 1px solid #ff85a2; color: #ff85a2; font-size: 0.35rem; font-weight: 700; width: fit-content;">Explore Spa</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Aura — Beauty Lounge &amp; Spa</h3>
+            <p>Luxurious web portal for Aura Beauty Lounge. Features responsive design grids, high-definition service image galleries, and structured appointment booking interfaces.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>CSS Modules</span><span>Luxury UI</span><span>Responsive Design</span>
+            </div>
+            <a href="https://aura-beauty-lounge.netlify.app/" target="_blank" rel="noopener" class="btn btn-sm">Live Demo →</a>
+          </div>
+        </article>
+
+        <!-- Project 9: Jigara AI (Private) -->
+        <article class="project-card reveal" id="project-jigara">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:280">
+              <div class="phone-mockup">
+                <div class="phone-notch"></div>
+                <div class="phone-screen bg-jigara">
+                  <div class="mock-header">
+                    <span class="mock-logo">Jigara AI</span>
+                    <div class="mock-avatar">AP</div>
+                  </div>
+                  <div class="mock-gallery">
+                    <div class="mock-gallery-item" style="background: #1a153b; border-color: #7c6aff;"></div>
+                    <div class="mock-gallery-item" style="background: #0d2c40; border-color: #00d4ff;"></div>
+                    <div class="mock-gallery-item" style="background: #360f29;"></div>
+                    <div class="mock-gallery-item" style="background: #192b15;"></div>
+                  </div>
+                  <div class="mock-prompt">
+                    <span>Futuristic cyberpunk city...</span>
+                    <button class="mock-btn">Generate</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Jigara AI — Image Generator</h3>
+            <p>Created a fast mobile client powered by Hugging Face AI APIs. Integrated Cloudinary media hosting to deliver high-quality, generated artwork in under 3 seconds.</p>
+            <div class="project-stack">
+              <span>React Native</span><span>Hugging Face</span><span>Cloudinary</span><span>Strapi</span><span>Node.js</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem;">
+              <span class="btn btn-sm btn-muted" style="width: 100%; text-align: center; justify-content: center; background: rgba(255, 184, 0, 0.08); color: #ffb800; border: 1px solid rgba(255, 184, 0, 0.2); font-size: 0.72rem; cursor: default; padding: 0.45rem;">🔒 Private Repo (NDA Protected)</span>
+              <p style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.4; margin: 0; font-style: italic;">Currently working &amp; client demand to be private.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 10: EduFlex (Private) -->
+        <article class="project-card reveal" id="project-eduflex">
+          <div class="project-img">
+            <div class="project-placeholder" style="--hue:150">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <div class="browser-address">eduflex.co.uk</div>
+                </div>
+                <div class="browser-screen bg-eduflex">
+                  <div class="mock-nav-web">
+                    <div class="mock-logo-web">EduFlex</div>
+                    <div class="mock-nav-links"><span></span><span></span></div>
+                  </div>
+                  <div class="mock-grid-web">
+                    <div class="mock-item-web">
+                      <div class="mock-item-header"></div>
+                      <div class="mock-item-text">Math Tutor</div>
+                      <div class="mock-item-price">$30/hr</div>
+                    </div>
+                    <div class="mock-item-web">
+                      <div class="mock-item-header" style="background: #7c6aff"></div>
+                      <div class="mock-item-text">Science Class</div>
+                      <div class="mock-item-price">$35/hr</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>EduFlex — Lesson Marketplace</h3>
+            <p>Deploys hybrid mobile and web platforms using Capacitor. Integrated instant Stripe checkout and geo-targeted maps discovery to help users locate and book lessons seamlessly.</p>
+            <div class="project-stack">
+              <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span><span>Capacitor</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem;">
+              <span class="btn btn-sm btn-muted" style="width: 100%; text-align: center; justify-content: center; background: rgba(255, 184, 0, 0.08); color: #ffb800; border: 1px solid rgba(255, 184, 0, 0.2); font-size: 0.72rem; cursor: default; padding: 0.45rem;">🔒 Private Repo (NDA Protected)</span>
+              <p style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.4; margin: 0; font-style: italic;">Currently working &amp; client demand to be private.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ SKILLS ══════════════════════════════════════════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <p class="section-tag reveal">— Expertise</p>
+      <h2 class="section-title reveal">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+      <div class="skills-grid reveal">
+        <div class="skill-item" data-level="95">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.405-.6-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+          </div>
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar"><div class="skill-fill" style="--w:95%"></div></div>
+        </div>
+        <div class="skill-item" data-level="93">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><rect x="3" y="3" width="18" height="18" rx="3"/><text x="12" y="16" text-anchor="middle" fill="#0a0a0f" font-size="9" font-weight="bold" font-family="Inter,sans-serif">RN</text></svg>
+          </div>
+          <span class="skill-name">React Native (Expo)</span>
+          <div class="skill-bar"><div class="skill-fill" style="--w:93%"></div></div>
+        </div>
+        <div class="skill-item" data-level="90">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.31 0-.6.054-.862.152C4.713 2.044 3.933 3.628 4.138 5.97c.06.679.22 1.408.462 2.17C2.94 8.89 2 9.87 2 11.025c0 1.163.958 2.157 2.634 2.91-.236.745-.391 1.456-.45 2.12-.2 2.35.58 3.94 2.11 4.502.26.1.549.149.854.149 1.355 0 3.126-.97 4.914-2.64 1.792 1.67 3.566 2.64 4.924 2.64.306 0 .596-.05.856-.15 1.528-.56 2.308-2.15 2.108-4.5-.059-.665-.218-1.377-.452-2.12 1.66-.756 2.602-1.746 2.602-2.904 0-1.146-.936-2.133-2.579-2.884.24-.756.397-1.481.457-2.165.2-2.348-.58-3.936-2.108-4.498a2.28 2.28 0 0 0-.86-.152z"/></svg>
+          </div>
+          <span class="skill-name">React.js / Next.js</span>
+          <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+        </div>
+        <div class="skill-item" data-level="88">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M11.998 24c-.321 0-.641-.084-.922-.247L8.14 22.017c-.438-.245-.224-.332-.08-.383.632-.22.76-.27 1.434-.653.071-.04.164-.025.237.015l2.256 1.339c.082.045.198.045.274 0l8.795-5.076c.082-.047.134-.141.134-.238V6.944c0-.1-.052-.192-.137-.242l-8.791-5.072a.27.27 0 0 0-.271 0L3.2 6.702c-.087.05-.14.144-.14.242v10.076c0 .096.053.189.136.236l2.409 1.392c1.307.654 2.108-.116 2.108-.89V7.787c0-.142.114-.253.256-.253h1.115c.139 0 .255.112.255.253v9.97c0 1.746-.951 2.748-2.604 2.748-.508 0-.909 0-2.026-.55l-2.307-1.33A1.85 1.85 0 0 1 1.5 17.02V6.944c0-.656.353-1.268.922-1.596L11.217.271a1.9 1.9 0 0 1 1.846 0l8.794 5.077c.57.328.922.94.922 1.596v10.076c0 .656-.352 1.268-.922 1.596l-8.795 5.077c-.28.163-.6.247-.922.247h-.142z"/></svg>
+          </div>
+          <span class="skill-name">Node.js / Express</span>
+          <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+        </div>
+        <div class="skill-item" data-level="87">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A6.04 6.04 0 0 1 8.83 17.1c.2-2.174 2.612-4.89 3.74-4.26 1.092.612 1.31 2.217.647 4.395a6.412 6.412 0 0 0 3.835-3.136c.343-.673.578-1.416.57-2.175-.006-.558-.087-1.34-.428-2.369z"/></svg>
+          </div>
+          <span class="skill-name">MongoDB / Firebase</span>
+          <div class="skill-bar"><div class="skill-fill" style="--w:87%"></div></div>
+        </div>
+        <div class="skill-item" data-level="82">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <span class="skill-name">Socket.io / Real-Time</span>
+          <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+        </div>
+        <div class="skill-item" data-level="78">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M13.983 11.078h2.119a.186.186 0 0 0 .186-.185V9.006a.186.186 0 0 0-.186-.186h-2.119a.185.185 0 0 0-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 0 0 .186-.186V3.574a.186.186 0 0 0-.186-.185h-2.118a.185.185 0 0 0-.185.185v1.888c0 .102.082.185.185.186m0 2.716h2.118a.187.187 0 0 0 .186-.186V6.29a.186.186 0 0 0-.186-.185h-2.118a.185.185 0 0 0-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 0 0 .184-.186V6.29a.185.185 0 0 0-.185-.185H8.1a.185.185 0 0 0-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 0 0 .185-.186V6.29a.186.186 0 0 0-.185-.185H5.136a.186.186 0 0 0-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 0 0 .186-.185V9.006a.186.186 0 0 0-.186-.186h-2.118a.185.185 0 0 0-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 0 0 .184-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.185.185 0 0 0-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 0 0 .185-.185V9.006a.186.186 0 0 0-.185-.186H5.136a.186.186 0 0 0-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 0 0 .184-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.185.185 0 0 0-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 0 0-.75.748 11.687 11.687 0 0 0 .692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.028 12.028 0 0 0 3.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288z"/></svg>
+          </div>
+          <span class="skill-name">Docker / CI/CD</span>
+          <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+        </div>
+        <div class="skill-item" data-level="72">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M11.146 0h3.924v18.165c-2.013.382-3.491.535-5.108.535-4.813 0-7.32-2.18-7.32-6.37 0-4.004 2.65-6.593 6.753-6.593.637 0 1.122.076 1.751.229V0zm0 9.143a3.894 3.894 0 0 0-1.298-.191c-1.985 0-3.13 1.222-3.13 3.359 0 2.076 1.084 3.22 3.07 3.22.428 0 .784-.031 1.358-.132V9.143zM23.358 6.065v10.39c0 3.56-.267 5.264-1.058 6.74-.737 1.398-1.706 2.283-3.706 3.267l-3.645-1.733c2-1.025 2.97-1.815 3.598-3.088.65-1.322.885-2.858.885-6.736V6.065h3.926z"/></svg>
+          </div>
+          <span class="skill-name">Django (Basic)</span>
+          <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ TESTIMONIALS ══════════════════════════════════════════════════ -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <p class="section-tag reveal">— Testimonials</p>
+      <h2 class="section-title reveal">Client <span class="gradient-text">Reviews</span></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal" id="testimonial-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Tauheed built our travel social network from scratch — real-time chat, GPS stamps, live video streaming. Delivered on time with incredible quality. An absolute joy to work with."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DL</div>
+            <div>
+              <strong>Daniel Laurent</strong>
+              <span>Founder, Trips App — France</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" id="testimonial-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Very professional developer who understands both the technical and business side. Our lesson marketplace works flawlessly on web and mobile. Stripe, Maps, chat — everything just works."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">EH</div>
+            <div>
+              <strong>Emily Hughes</strong>
+              <span>Product Lead, EduFlex — UK</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" id="testimonial-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Tauheed integrated Hugging Face AI models into our mobile app seamlessly. Background removal, image generation — all running smoothly. 100% on-time delivery. Highly recommended."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AP</div>
+            <div>
+              <strong>Alex Pemberton</strong>
+              <span>CTO, Jigara AI — UK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ FAQ ══════════════════════════════════════════════════ -->
+  <section id="faq" class="section faq">
+    <div class="container">
+      <p class="section-tag reveal">— Questions</p>
+      <h2 class="section-title reveal">Frequently Asked <span class="gradient-text">Questions</span></h2>
+      <div class="faq-list reveal">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you work with clients in different timezones?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, I regularly work with clients in the US, UK, and Europe. I configure overlapping work hours for communication via Slack, Discord, and Zoom, ensuring smooth updates.</p>
+          </div>
+        </div>
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is your typical project timeline?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Simple websites and MVP apps typically take 2-4 weeks. Larger full-stack platforms with real-time features and custom backends range from 6-10 weeks. I guarantee 100% on-time delivery.</p>
+          </div>
+        </div>
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you handle App Store and Google Play submissions?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, I manage the complete publishing lifecycle. This includes generating certificates, setting up store listings, preparing screenshot mockups, and handling app review questions until approval.</p>
+          </div>
+        </div>
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can we sign an NDA before we start?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. I am happy to sign a Non-Disclosure Agreement (NDA) before discussing your project concept, database architectures, or proprietary algorithms to keep your IP fully protected.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ CONTACT ══════════════════════════════════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <p class="section-tag reveal">— Contact</p>
+      <h2 class="section-title reveal">Let's Build Something<br/><span class="gradient-text">Great Together</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>Have a project in mind? I'd love to hear about it. Drop me a message and let's build something amazing together.</p>
+          <div class="contact-detail">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:tauheedjunior@gmail.com">tauheedjunior@gmail.com</a>
+          </div>
+          <div class="contact-detail">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Pakistan — Available Worldwide (Remote)</span>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/tauhee56" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/tauheed-ahmad-sukhera" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <!-- TODO: Get your free access key from https://web3forms.com and paste it in the value below -->
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+          <input type="hidden" name="subject" value="New Lead from Portfolio" />
+          <input type="hidden" name="from_name" value="Portfolio Contact Form" />
+
+          <div class="form-group">
+            <input type="text" id="formName" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="formEmail" name="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <select id="formService" name="service" required>
+              <option value="" disabled selected>What do you need built?</option>
+              <option value="Mobile App">Mobile App (iOS & Android)</option>
+              <option value="Website / Web App">Website / Web Application</option>
+              <option value="Full-Stack SaaS">Full-Stack SaaS Platform</option>
+              <option value="API / Backend Integration">API & Backend Integration</option>
+              <option value="Other Project">Other Custom Project</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <select id="formBudget" name="budget" required>
+              <option value="" disabled selected>Estimated Budget</option>
+              <option value="Less than $5,000">Less than $5,000</option>
+              <option value="$5,000 - $10,000">$5,000 - $10,000</option>
+              <option value="$10,000 - $25,000">$10,000 - $25,000</option>
+              <option value="$25,000+">$25,000+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="formMessage" name="message" rows="4" placeholder="Tell me about your project goals..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ FOOTER ══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Tauheed Ahmad. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/tauhee56" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/tauheed-ahmad-sukhera" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating -->
+  <a href="https://wa.me/923116705568" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp" id="whatsappBtn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
